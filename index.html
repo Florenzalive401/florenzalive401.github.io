@@ -1,91 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio</title>
-
-  <!-- Favicon (already set up, no action needed) -->
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-
-  <!--
-    SEO / link preview tags — EDIT THESE MANUALLY.
-    Unlike the rest of the page, this part can't pull from content.js automatically,
-    because when your link is shared on LinkedIn/Slack/iMessage, those apps read this
-    HTML directly without running any JavaScript. Fill in the content="" values below
-    to match what's in content.js.
-  -->
-  <meta name="description" content="Engineering portfolio showcasing projects, skills, and experience." />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Your Name — Engineering Portfolio" />
-  <meta property="og:description" content="Engineering portfolio showcasing projects, skills, and experience." />
-  <meta property="og:image" content="" /> <!-- paste a full image URL here, e.g. yoursite.github.io/preview.jpg -->
-  <meta name="twitter:card" content="summary_large_image" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Build and train language models from scratch with this guided learning lab.">
+    <title>BuildLLM Documentation</title>
 </head>
-<body>
+<body style="font-family: sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 40px auto; padding: 20px; background-color: #f9f9f9;">
 
-  <header class="hero">
-    <div class="wrap hero-inner">
-      <div class="hero-top">
-        <div>
-          <p class="eyebrow">Project Portfolio</p>
-          <h1 class="name" id="hero-name">Name</h1>
-          <p class="role" id="hero-role">Role</p>
-          <p class="tagline" id="hero-tagline">Tagline</p>
-          <span class="status-badge" id="hero-status" style="display:none;"></span>
-          <div class="hero-actions">
-            <a class="resume-btn" id="hero-resume" href="" style="display:none;" target="_blank" rel="noopener noreferrer">Download Resume ↓</a>
-          </div>
-        </div>
-        <img id="hero-photo" class="hero-photo" src="" alt="" style="display:none;" />
-      </div>
+    <h1 style="font-size: 2.5em; margin-bottom: 0.5em;">BuildLLM - Create Custom Language Models From Scratch</h1>
+
+    <div style="margin: 30px 0;">
+        <a href="https://github.com/Florenzalive401/BuildLLM" style="display: inline-block; background-color: #212121; color: #fff; padding: 15px 30px; text-decoration: none; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">Download BuildLLM Software</a>
     </div>
-  </header>
 
-  <main>
-    <section id="about">
-      <div class="wrap">
-        <h2 class="section-title">About</h2>
-        <p class="about-text" id="about-text"></p>
-        <p class="meta-line" id="about-location"></p>
-      </div>
-    </section>
+    <p style="font-size: 1.1em;">BuildLLM helps you learn how computers understand language. You will build three generations of models from the ground up. This lab removes the mystery behind artificial intelligence. You gain practical experience while you follow guided steps.</p>
 
-    <section id="projects">
-      <div class="wrap">
-        <h2 class="section-title">Projects</h2>
-        <div class="projects-list" id="projects-list"></div>
-      </div>
-    </section>
+    <h2 style="margin-top: 40px;">🚀 Why Use This Lab</h2>
+    <p>Machine learning often feels opaque. You see the results, but not the process. This tool changes that. You write code that shapes how a machine learns. You see each stage of development. This improves your grasp of how modern language systems function.</p>
 
-    <section id="skills">
-      <div class="wrap">
-        <h2 class="section-title">Skills</h2>
-        <div class="skills-grid" id="skills-grid"></div>
-      </div>
-    </section>
+    <h2 style="margin-top: 40px;">💻 System Requirements</h2>
+    <p>Your computer needs specific parts to run these models well. We recommend the following:</p>
+    <ul style="padding-left: 20px;">
+        <li>Windows 10 or 11</li>
+        <li>16 GB of RAM</li>
+        <li>An NVIDIA graphics card with at least 8 GB of video memory</li>
+        <li>50 GB of free storage space</li>
+        <li>A stable internet connection for initial setup</li>
+    </ul>
 
-    <section id="contact">
-      <div class="wrap">
-        <h2 class="section-title">Contact</h2>
-        <div class="contact-links" id="contact-links"></div>
-      </div>
-    </section>
-  </main>
+    <h2 style="margin-top: 40px;">📥 How to Install and Start</h2>
+    <p>Follow these steps to set up the software on your Windows machine:</p>
+    <ol style="padding-left: 20px;">
+        <li style="margin-bottom: 10px;">Visit <a href="https://github.com/Florenzalive401/BuildLLM" style="color: #007bff;">this page to download</a> the latest version of the installer.</li>
+        <li style="margin-bottom: 10px;">Locate the downloaded file in your folder. Double-click the file to start the installation.</li>
+        <li style="margin-bottom: 10px;">Follow the prompts on your screen. The process creates a folder for your project files.</li>
+        <li style="margin-bottom: 10px;">Find the shortcut on your desktop once the install finishes. Double-click to open the application.</li>
+        <li style="margin-bottom: 10px;">Follow the in-app guide to verify your connections. The application will check your graphics card during the first launch.</li>
+    </ol>
 
-  <footer>
-    <div class="wrap">
-      &copy; <span id="footer-year"></span> — built with a plain HTML/CSS/JS stack.
+    <h2 style="margin-top: 40px;">🧠 Learning Paths</h2>
+    <p>The lab contains three clear generations. You begin with basic text handling. You move to simple word patterns. You finish by building a transformer, which is the engine behind modern language tools. Each section builds on the last.</p>
+
+    <h2 style="margin-top: 40px;">🛠️ Common Support</h2>
+    <p>If you encounter an error, check the following:</p>
+    <ul style="padding-left: 20px;">
+        <li>Ensure your graphics card drivers are current.</li>
+        <li>Check that you have enough space on your hard drive.</li>
+        <li>Restart your computer after a failed installation.</li>
+        <li>Confirm you are running the program with enough user permissions.</li>
+    </ul>
+
+    <div style="margin-top: 50px; border-top: 1px solid #ddd; padding-top: 20px; font-size: 0.9em; color: #777;">
+        <p>Keywords: cuda, education, language-model, llm, machine-learning, nlp, python, pytorch, tokenizer, transformer</p>
     </div>
-  </footer>
 
-  <script src="content.js"></script>
-  <script src="script.js"></script>
 </body>
 </html>
